@@ -1,0 +1,87 @@
+<svg width="1200" height="340" viewBox="0 0 1200 340" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">tkc123-gs research profile banner</title>
+  <desc id="desc">A dark scientific banner highlighting Gaussian Splatting, Digital Twins, and Large-Scale Scene Modeling.</desc>
+
+  <defs>
+    <linearGradient id="background" x1="40" y1="20" x2="1160" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#07111F" />
+      <stop offset="0.52" stop-color="#0D1728" />
+      <stop offset="1" stop-color="#11182B" />
+    </linearGradient>
+    <linearGradient id="accent" x1="260" y1="80" x2="920" y2="275" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5AE0C7" />
+      <stop offset="0.55" stop-color="#7C9CFF" />
+      <stop offset="1" stop-color="#B17CFF" />
+    </linearGradient>
+    <radialGradient id="glowA" cx="0" cy="0" r="1" gradientTransform="translate(1015 72) rotate(142) scale(360 230)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7C9CFF" stop-opacity="0.24" />
+      <stop offset="1" stop-color="#7C9CFF" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowB" cx="0" cy="0" r="1" gradientTransform="translate(155 315) rotate(-35) scale(380 190)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5AE0C7" stop-opacity="0.18" />
+      <stop offset="1" stop-color="#5AE0C7" stop-opacity="0" />
+    </radialGradient>
+    <filter id="blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" />
+    </filter>
+    <filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="7" />
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#D5E5FF" stroke-opacity="0.035" />
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="340" rx="24" fill="url(#background)" />
+  <rect width="1200" height="340" rx="24" fill="url(#glowA)" />
+  <rect width="1200" height="340" rx="24" fill="url(#glowB)" />
+  <rect width="1200" height="340" rx="24" fill="url(#grid)" />
+
+  <g opacity="0.72">
+    <path d="M866 235C917 187 959 162 1009 121C1053 85 1100 83 1147 96" stroke="url(#accent)" stroke-width="1.2" stroke-dasharray="5 8" />
+    <path d="M838 269C917 241 968 229 1016 188C1061 149 1094 139 1167 145" stroke="#5AE0C7" stroke-opacity="0.42" stroke-width="1" />
+  </g>
+
+  <g filter="url(#blur)">
+    <ellipse cx="935" cy="226" rx="28" ry="10" transform="rotate(-20 935 226)" fill="#5AE0C7" fill-opacity="0.18" />
+    <ellipse cx="1049" cy="148" rx="38" ry="13" transform="rotate(22 1049 148)" fill="#7C9CFF" fill-opacity="0.2" />
+    <ellipse cx="1121" cy="105" rx="24" ry="9" transform="rotate(-12 1121 105)" fill="#B17CFF" fill-opacity="0.17" />
+  </g>
+
+  <g>
+    <circle cx="861" cy="263" r="4" fill="#5AE0C7" />
+    <circle cx="889" cy="245" r="7" fill="#5AE0C7" fill-opacity="0.68" />
+    <circle cx="918" cy="232" r="3" fill="#9AF4E3" />
+    <circle cx="942" cy="220" r="9" fill="#5AE0C7" fill-opacity="0.42" />
+    <circle cx="967" cy="204" r="5" fill="#7C9CFF" />
+    <circle cx="992" cy="183" r="11" fill="#7C9CFF" fill-opacity="0.38" />
+    <circle cx="1018" cy="165" r="4" fill="#B4C4FF" />
+    <circle cx="1047" cy="145" r="8" fill="#7C9CFF" fill-opacity="0.62" />
+    <circle cx="1075" cy="126" r="3" fill="#C5ADFF" />
+    <circle cx="1102" cy="109" r="10" fill="#B17CFF" fill-opacity="0.36" />
+    <circle cx="1130" cy="98" r="5" fill="#B17CFF" />
+    <circle cx="1155" cy="96" r="3" fill="#E1D6FF" />
+  </g>
+
+  <g opacity="0.36">
+    <circle cx="861" cy="263" r="14" fill="#5AE0C7" filter="url(#softGlow)" />
+    <circle cx="992" cy="183" r="19" fill="#7C9CFF" filter="url(#softGlow)" />
+    <circle cx="1102" cy="109" r="18" fill="#B17CFF" filter="url(#softGlow)" />
+  </g>
+
+  <g opacity="0.5" stroke="#7C9CFF" stroke-width="1">
+    <path d="M838 288L1171 54" />
+    <path d="M889 300L1180 96" />
+    <path d="M850 226L1080 65" />
+  </g>
+
+  <g font-family="Inter, Segoe UI, Arial, sans-serif">
+    <text x="72" y="105" fill="#5AE0C7" font-size="16" font-weight="700" letter-spacing="4">3D VISION · NEURAL RENDERING</text>
+    <text x="68" y="179" fill="#F4F7FB" font-size="58" font-weight="750" letter-spacing="-1.5">tkc123-gs</text>
+    <rect x="71" y="204" width="535" height="3" rx="1.5" fill="url(#accent)" />
+    <text x="72" y="248" fill="#AAB7CF" font-size="21" font-weight="500" letter-spacing="0.4">Gaussian Splatting  ·  Digital Twins  ·  Large-Scale Scenes</text>
+    <text x="72" y="287" fill="#71809B" font-size="15" letter-spacing="1.2">RECONSTRUCTING REALITY AT SCALE</text>
+  </g>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="338.5" rx="23.25" stroke="url(#accent)" stroke-opacity="0.28" stroke-width="1.5" />
+</svg>
